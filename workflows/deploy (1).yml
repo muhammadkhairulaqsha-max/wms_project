@@ -1,5 +1,5 @@
 
-name: Deploy HalalLogix WMS
+name: Deploy Website 
 
 on:
   push:
